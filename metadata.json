@@ -1,0 +1,6 @@
+{
+  "name": "Daftarim",
+  "description": "Nasiya va qarz daftari. Mijozlar, ta’minotchilar va xodimlar bilan hisob-kitobni real vaqtda bir nechta qurilmada sinxron yuritish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
